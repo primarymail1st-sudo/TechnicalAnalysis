@@ -1,0 +1,29 @@
+[
+  {
+    "symbol": "AAPL",
+    "provider": "Yahoo Finance through quantmod 0.4.29",
+    "retrieved_date": "2026-11-23",
+    "start": "2023-01-03",
+    "end": "2023-12-29",
+    "rows": 250,
+    "sha256": "62d0c805213ebf25e1427a60f00e17d91700933d49c1af98b8a8ff7b37810603"
+  },
+  {
+    "symbol": "GOOG",
+    "provider": "Yahoo Finance through quantmod 0.4.29",
+    "retrieved_date": "2026-11-23",
+    "start": "2023-01-03",
+    "end": "2023-12-29",
+    "rows": 250,
+    "sha256": "b54de75b00a5d283631eae3f9c6da7b1ebfae3dddae553b3736e00ec95714db2"
+  },
+  {
+    "symbol": "MSFT",
+    "provider": "Yahoo Finance through quantmod 0.4.29",
+    "retrieved_date": "2026-11-23",
+    "start": "2023-01-03",
+    "end": "2023-12-29",
+    "rows": 250,
+    "sha256": "2a8335632c5d827d5f29c40bd16e3b960d96794c186000c6c8c2a4a7293e7dee"
+  }
+]

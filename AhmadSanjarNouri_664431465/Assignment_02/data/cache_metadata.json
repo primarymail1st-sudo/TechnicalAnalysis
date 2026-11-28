@@ -1,0 +1,29 @@
+[
+  {
+    "symbol": "CSCO",
+    "provider": "Yahoo Finance through quantmod 0.4.29",
+    "retrieved_date": "2026-11-23",
+    "start": "2023-01-03",
+    "end": "2023-12-29",
+    "rows": 250,
+    "sha256": "81e2abebdb362115976de1c124162e0bd01d500c5639a532e65fee60a48a4913"
+  },
+  {
+    "symbol": "IBM",
+    "provider": "Yahoo Finance through quantmod 0.4.29",
+    "retrieved_date": "2026-11-23",
+    "start": "2023-01-03",
+    "end": "2023-12-29",
+    "rows": 250,
+    "sha256": "e693708ce0ac32f0b98800a74700e25612d5802a049efbfbb7df4a2ecb9fcca0"
+  },
+  {
+    "symbol": "INTC",
+    "provider": "Yahoo Finance through quantmod 0.4.29",
+    "retrieved_date": "2026-11-23",
+    "start": "2023-01-03",
+    "end": "2023-12-29",
+    "rows": 250,
+    "sha256": "78a813d8b712129bb081c4015845cd4c0901ec0c89a5669c05ef7fe581b03218"
+  }
+]

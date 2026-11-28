@@ -1,0 +1,7 @@
+.Rhistory
+.RData
+.Rproj.user/
+~$*.docx
+
+# Repository screenshots are embedded in reports only.
+**/screenshots/
